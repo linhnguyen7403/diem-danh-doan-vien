@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Điểm danh đoàn viên</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+  <h2>📍 ĐIỂM DANH ĐOÀN VIÊN</h2>
+
+  <div id="diemDanhForm">
+    <input id="hoTen" placeholder="Nhập họ và tên">
+    <input id="truongTHPT" placeholder="Trường THPT đã học">
+    <button onclick="diemDanh()">XÁC NHẬN</button>
+  </div>
+
+  <button onclick="loginAdmin()">🔑 Quản lý đăng nhập</button>
+  <button id="btnXuat" onclick="xuatExcel()" style="display:none;">📥 XUẤT FILE EXCEL</button>
+
+  <div id="adminSettings" style="display:none; margin-top:15px;">
+    <h3>Cài đặt điểm danh</h3>
+    <label>Giờ bắt đầu (HH:MM):</label>
+    <input id="timeStart" type="time">
+    <label>Giờ kết thúc (HH:MM):</label>
+    <input id="timeEnd" type="time">
+    <button id="saveTimeBtn">💾 Lưu thời gian</button>
+  </div>
+
+  <div id="msg"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
